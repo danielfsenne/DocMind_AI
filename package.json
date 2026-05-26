@@ -1,0 +1,21 @@
+{
+  "name": "docmind-ai",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "bun run --cwd apps/api dev",
+    "dev:web": "npm run --prefix apps/web dev",
+    "dev": "concurrently \"bun run dev:api\" \"bun run dev:web\"",
+    "db:migrate": "bun run --cwd apps/api prisma migrate dev",
+    "db:studio": "bun run --cwd apps/api prisma studio",
+    "db:generate": "bun run --cwd apps/api prisma generate",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

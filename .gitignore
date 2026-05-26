@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+apps/api/prisma/migrations/
+uploads/*
+!uploads/.gitkeep
+apps/web/.next/
+apps/api/dist/
+*.log
+bun.lockb
+package-lock.json
+.DS_Store
+Thumbs.db
